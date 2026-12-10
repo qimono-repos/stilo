@@ -17,11 +17,10 @@ The chameleon is the mascot of STILo. It adapts its form and color to context wh
 ## Contents
 
 - [Palette](skills/qimono-palette/SKILL.md) — element-named color system (Oxygen Blue, Neon Magenta, Krypton Void…)
-- [Naming game](skills/qimono-naming-game/SKILL.md) — rules for naming new Qimono projects and roles
 - Assets — logos and reference images
 
 ## Licence
 
 AGPL-3.0-or-later, like the rest of Qimono (TM).
 
-This repository holds design-system guidance, not a closed trademark library. The copyleft licence lets others fork or clone the system to build compatible interfaces (the same way Material Design can be used as inspiration) while requiring improvements to the guidelines themselves to stay open.
+STILo is the trademark and design system of Qimono. The guidelines are published so others can use them as reference when building compatible interfaces. The AGPL licence keeps improvements to the system itself open.
