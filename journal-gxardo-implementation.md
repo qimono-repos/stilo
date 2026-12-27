@@ -1,33 +1,35 @@
 # Journal: GXARDO Implementation
 
-Success case with a documented moonshot miss. For graphic designers and image-generation experts.
+Success case, including a completed moonshot. For graphic designers and image-generation experts.
 
 **Date**: 2026-12-27  
 **Project**: GXARDO — pure-infrastructure flora, the cultivated garden that holds GVATTURO and personal-machine configurations  
-**Final approved version**: the greenhouse + proper Q composition before the final moonshot attempts  
-**Overall result**: goal achieved
+**Final approved version**: Q as the greenhouse door, tail as path, neon-pipe door frame, restored palette  
+**Overall result**: outstanding — moonshot succeeded
 
-## What worked
+## What worked from the start
 
-- Soft organic / discrete low-poly organism that reads as a living garden steward rather than diamonds.
-- Proper Q frame (circular body + tail) containing the organism.
-- Glass greenhouse (invernadero) outside the Q with climbing vines (enredaderas).
-- Palette 003 with a successful flora shift (still recognizably Qimono).
+- Soft organic / discrete low-poly organism that reads as a living garden steward.
+- Glass greenhouse (invernadero) with climbing vines (enredaderas).
+- Palette 003 with a successful flora shift.
 - Tagline “THE INFRASTRUCTURE GARDEN” + BY QIMONO.
-- Font face and overall family consistency with the successful GVATTURO identity.
+- Family consistency with the successful GVATTURO identity.
 
-The approved image successfully combined the stronger personality organism, the Q, and the greenhouse into one coherent branded piece.
-
-## Moonshot attempt and fatal error
+## Moonshot path
 
 An extra-mile request was made: make the containing Q the door of the greenhouse, with the Q tail as a path.
 
-The attempts that followed produced beautiful individual elements (palette, organism, greenhouse, typography) but failed to link them into a single gestalt. The fatal error was a Q hanging in the air, unconnected to the greenhouse structure and to the organism’s grounding. Everything looked polished yet completely unlinked.
+Early attempts failed by leaving elements unlinked. The fatal error was a Q hanging in the air, or a tail pointing the wrong direction (reading as a 9 or mirrored Q instead of a Q).
 
-Lesson: when a composition is already coherent, further conceptual integration must preserve the physical and visual connections that already work. Adding a new idea (Q-as-door) without locking the existing relationships produces decorative fragments instead of a stronger whole.
+The final low-pressure correction fixed the three remaining issues:
+1. Q direction corrected so the form reads as a proper Q.
+2. Stronger palette restored from earlier successful versions.
+3. Door frame rendered as a neon pipe in a different color and material from the rest of the greenhouse.
+
+The result is structurally linked: the Q is the door, the tail is the path, the organism stands inside, and the greenhouse frames the entrance.
 
 ## Key takeaway
 
-The goal was achieved before the moonshot. The approved greenhouse + Q version is the reference. The later attempts are useful only as a cautionary example of over-integration.
+The difference between a strong design and an exceptional one was the willingness to keep correcting the structural link until the Q and the greenhouse became one thing. Early polished but unlinked versions were useful only as warnings. The final version is the one that will be used for the GXARDO project.
 
-Congratulations are due for the successful design. The ramp-off is recorded so it does not repeat.
+This is the reference for future Flora work that requires conceptual integration beyond the first coherent composition.
