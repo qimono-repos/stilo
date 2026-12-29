@@ -4,7 +4,8 @@ The blueprint base layer is the technical-drawing paper of Qimono: a dark sheet 
 
 ![Qimono blueprint base](assets/blueprint/qimono-blueprint-base.png)
 
-- File: [`assets/blueprint/qimono-blueprint-base.png`](assets/blueprint/qimono-blueprint-base.png)
+- File: [`assets/blueprint/qimono-blueprint-base.png`](assets/blueprint/qimono-blueprint-base.png) (raster)
+- Vector: [`assets/blueprint/qimono-blueprint-base.svg`](assets/blueprint/qimono-blueprint-base.svg), printed size 210 × 297 mm. Rendered at 1240 × 1754 px it is pixel-identical to the PNG. Regenerate it with `python3 assets/blueprint/generate_blueprint_svg.py` (standard library only); the script holds the grid geometry and colors.
 - Size: 1240 × 1754 px, A4 portrait at 150 dpi (59 px = 1 cm)
 - Figma: [Qimono Blueprint Base v2](https://www.figma.com/design/Ez1s3nFzMPqVRV8l7CP88U/Qimono-Blueprint-Base-v2?node-id=1-2) — the base layer as frame `qimono-blueprint-base`
 - Colors: the Blueprint Set of [Qimono Palette 004](skills/qimono-palette/SKILL.md#blueprint-set)
