@@ -51,7 +51,7 @@ Contrast on Carbon Ink #1A1A2E (WCAG; 4.5 : 1 is the minimum for body text):
 | Titanium Silver #A0AEC0 | 7.6 : 1 | Lines; also safe for body text on blueprint |
 | Neon Magenta #E65BB2 | 5.3 : 1 | Frame, markers, highlighted text |
 
-The four blueprint atoms built from these colors are documented in [BLUEPRINT.md](../../BLUEPRINT.md).
+The four blueprint atoms built from these colors are documented in [BLUEPRINT.md](../../BLUEPRINT.md) and sampled in Figma: [Blueprint atoms](https://www.figma.com/design/Ez1s3nFzMPqVRV8l7CP88U/Qimono-Blueprint-Base-v2?node-id=11-7) (variable collection **Qimono Palette**).
 
 ## Recommended Core Set for FUNDAMENTO
 
