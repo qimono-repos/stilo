@@ -32,6 +32,8 @@ STILo work happens in the repo **and** in Figma, so a session without the Figma 
 | [skills/qimono-palette/SKILL.md](skills/qimono-palette/SKILL.md) | The palette (004): 14 core colors + 3 Blueprint Set colors. Its [CHANGELOG](skills/qimono-palette/CHANGELOG.md) |
 | [BLUEPRINT.md](BLUEPRINT.md) | Blueprint base layer, its 4 atoms, grid geometry, Figma links |
 | `assets/blueprint/` | Blueprint PNG and SVG, `generate_blueprint_svg.py`, `check_blueprint_svg.py` |
+| `scripts/bootstrap-figma-mcp.sh` | Installs the Figma MCP plugin/server (Step 0) |
+| [FIGMA-MCP-SETUP.md](FIGMA-MCP-SETUP.md) | Figma MCP setup by hand, per client |
 | [FIGMA.md](FIGMA.md) | Figma limits, rules, and a table of everything on the canvas |
 | `skills/` | Other knowledge skills (slides, mascots, stickers) |
 | `journal/` | Implementation journals |
