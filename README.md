@@ -16,6 +16,9 @@ The chameleon is the mascot of STILo. It adapts its form and color to context wh
 
 ## Contents
 
+- [AGENTS.md](AGENTS.md) — start here if you are an agent or new contributor: rules, repo map, current Figma state
+- [Set up the Figma MCP server](FIGMA-MCP-SETUP.md) — connect your editor or agent to Figma (Claude Code, Codex, Cursor, VS Code…)
+
 - [Palette](skills/qimono-palette/SKILL.md) — element-named color system (Oxygen Blue, Neon Magenta, Krypton Void…)
 - [Blueprint](BLUEPRINT.md) — blueprint base layer and its atomic assets (paper, grid lines, frame)
 - [Working in Figma](FIGMA.md) — Figma plan limits and where to draw (read before creating anything in Figma)

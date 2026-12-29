@@ -1,6 +1,6 @@
 # Working in Figma
 
-Notes for people, Claude and any other MCP client that draws in Figma for STILo.
+Notes for people, Claude and any other MCP client that draws in Figma for STILo. To connect your agent to Figma first, see [FIGMA-MCP-SETUP.md](FIGMA-MCP-SETUP.md).
 
 ## Limit: do not create new Figma files
 
