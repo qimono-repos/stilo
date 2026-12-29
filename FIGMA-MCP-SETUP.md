@@ -10,6 +10,18 @@ Source: Figma's [Set up the remote server](https://developers.figma.com/docs/fig
 - Prefer the **plugin** where a client has one: it brings the server settings *and* Figma's skills (such as `/figma-use`), which agents need to draw reliably.
 - Rate limits and access per plan: [Rate limits & access](https://developers.figma.com/docs/figma-mcp-server/rate-limits-access/).
 
+## Quick start: the bootstrap script
+
+From the root of this repository:
+
+```bash
+scripts/bootstrap-figma-mcp.sh --check          # what is installed?
+scripts/bootstrap-figma-mcp.sh                  # install into Claude Code
+scripts/bootstrap-figma-mcp.sh --client all     # Claude Code, Codex CLI and VS Code
+```
+
+It does the install commands below for you, and is safe to run again. It cannot sign you in: afterwards, restart your client and sign in to Figma as described for your client below.
+
 ## Claude Code (what STILo was built with)
 
 You need Claude Code installed first.

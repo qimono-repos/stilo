@@ -2,11 +2,27 @@
 
 STILo is the design system of **Qimono**, the startup. Read this first in every new session, whoever you are (Claude Code, another MCP client, a person).
 
-## Before you start
+## Step 0 — make sure you have Figma, before any other work
 
-1. Connect the Figma MCP server: [FIGMA-MCP-SETUP.md](FIGMA-MCP-SETUP.md). STILo work is done in the repo **and** in Figma.
-2. Read [FIGMA.md](FIGMA.md): the Figma plan limits files, so you draw in sections on one existing canvas.
-3. Agents with Figma skills: load `figma-use` before any `use_figma` call, and also `figma-generate-library` when you create variables or components.
+STILo work happens in the repo **and** in Figma, so a session without the Figma MCP tools cannot finish any task. Check first:
+
+1. **Do you have Figma tools?** In Claude Code they are named `mcp__plugin_figma_figma__*` (for example `use_figma`, `get_screenshot`); in other clients, look for a `figma` MCP server. If yes, go to step 4.
+2. **If not, install them.** An agent may run this itself (it changes only the user's Claude Code plugin settings):
+
+   ```bash
+   scripts/bootstrap-figma-mcp.sh --check   # report only
+   scripts/bootstrap-figma-mcp.sh           # install the Figma plugin into Claude Code
+   scripts/bootstrap-figma-mcp.sh --client codex    # or: vscode, all
+   ```
+
+   It installs the official Figma plugin (`figma@claude-plugins-official`, which includes Figma's skills) and falls back to the plain server (`https://mcp.figma.com/mcp`) if plugins are blocked. Running it twice is harmless. Steps per client, by hand: [FIGMA-MCP-SETUP.md](FIGMA-MCP-SETUP.md).
+3. **Then stop and hand over to the person.** An agent cannot finish setup alone. Tell them to:
+   - restart the client, so the new tools load in a new session;
+   - sign in to Figma: in Claude Code type `/plugin` → **Installed** → **figma** → Enter → **Allow access** in the browser.
+
+   Do not start STILo work in a session that has no Figma tools.
+4. **Read [FIGMA.md](FIGMA.md)**: the Figma plan limits files, so you draw in sections on one existing canvas.
+5. Agents with Figma skills: load `figma-use` before any `use_figma` call, and also `figma-generate-library` when you create variables or components.
 
 ## Map of the repo
 
