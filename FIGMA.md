@@ -21,3 +21,4 @@ So:
 |------|------------|---------------|
 | [`qimono-blueprint-base`](https://www.figma.com/design/Ez1s3nFzMPqVRV8l7CP88U/Qimono-Blueprint-Base-v2?node-id=1-2) | Blueprint base layer, raster image | [BLUEPRINT.md](BLUEPRINT.md) |
 | [Blueprint atoms](https://www.figma.com/design/Ez1s3nFzMPqVRV8l7CP88U/Qimono-Blueprint-Base-v2?node-id=11-7) | The four atoms as components | [BLUEPRINT.md](BLUEPRINT.md#atoms) |
+| [Blueprint base (SVG)](https://www.figma.com/design/Ez1s3nFzMPqVRV8l7CP88U/Qimono-Blueprint-Base-v2?node-id=12-2) | The base layer as editable vectors, colors bound to Qimono Palette | [BLUEPRINT.md](BLUEPRINT.md) |
