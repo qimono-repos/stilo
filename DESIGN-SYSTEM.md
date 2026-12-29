@@ -1,6 +1,6 @@
 # Qimono Design System Notes
 
-Persistent decisions for the visual language. Updated 2026-12-26.
+Persistent decisions for the visual language. Updated 2026-12-29.
 
 ## Low-poly geometric language
 
@@ -28,6 +28,10 @@ Use Liquid Glass / frosted glass / neon pipe treatments on UI elements, dashboar
 
 ## Palette
 
-Authoritative reference remains Qimono Palette 003 (see skills/qimono-palette/).
+Authoritative reference is Qimono Palette 004 (see skills/qimono-palette/): the 14-color Core Palette plus the 3-color Blueprint Set.
 
 Do not invent colors outside the system.
+
+## Blueprint base
+
+Technical-drawing surfaces use the blueprint base layer and its four atoms (paper, minor line, major line, frame line). See [BLUEPRINT.md](BLUEPRINT.md).

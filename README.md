@@ -17,6 +17,7 @@ The chameleon is the mascot of STILo. It adapts its form and color to context wh
 ## Contents
 
 - [Palette](skills/qimono-palette/SKILL.md) — element-named color system (Oxygen Blue, Neon Magenta, Krypton Void…)
+- [Blueprint](BLUEPRINT.md) — blueprint base layer and its atomic assets (paper, grid lines, frame)
 - Assets — logos and reference images
 
 ## Licence
